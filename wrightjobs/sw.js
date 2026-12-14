@@ -1,8 +1,8 @@
 // Wright Jobs service worker: network first, the last good copy when offline.
 // table.py fills in the build, so each new build replaces the cache.
-const CACHE = "wrightjobs-20261007194852";
+const CACHE = "wrightjobs-20261214155126";
 const FILES = ["./", "manifest.webmanifest", "favicon.png", "icon-192.png", "icon-512.png",
-  "icon-maskable-512.png", "apple-touch-icon.png"];
+  "icon-maskable-512.png", "apple-touch-icon.png", "icons.webp"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
