@@ -1,0 +1,39 @@
+{
+  "index.html": {
+    "file": "assets/index-hXMfZzWC.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/data/halmare_00.items.json",
+      "src/data/karvenia_08.items.json"
+    ],
+    "css": [
+      "assets/index-D7lgpnWq.css"
+    ],
+    "assets": [
+      "assets/halmare_00.icons-TZ7CGKbe.webp",
+      "assets/karvenia_08.icons-DMBpZ5aG.webp"
+    ]
+  },
+  "src/data/halmare_00.icons.webp": {
+    "file": "assets/halmare_00.icons-TZ7CGKbe.webp",
+    "src": "src/data/halmare_00.icons.webp"
+  },
+  "src/data/halmare_00.items.json": {
+    "file": "assets/halmare_00.items-CmNWMqIv.js",
+    "name": "halmare_00.items",
+    "src": "src/data/halmare_00.items.json",
+    "isDynamicEntry": true
+  },
+  "src/data/karvenia_08.icons.webp": {
+    "file": "assets/karvenia_08.icons-DMBpZ5aG.webp",
+    "src": "src/data/karvenia_08.icons.webp"
+  },
+  "src/data/karvenia_08.items.json": {
+    "file": "assets/karvenia_08.items-DIFiYoN8.js",
+    "name": "karvenia_08.items",
+    "src": "src/data/karvenia_08.items.json",
+    "isDynamicEntry": true
+  }
+}
