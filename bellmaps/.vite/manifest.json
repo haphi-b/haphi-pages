@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-hXMfZzWC.js",
+    "file": "assets/index-Cm4AUjRc.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -9,7 +9,7 @@
       "src/data/karvenia_08.items.json"
     ],
     "css": [
-      "assets/index-D7lgpnWq.css"
+      "assets/index-DI2wIzZ3.css"
     ],
     "assets": [
       "assets/halmare_00.icons-TZ7CGKbe.webp",
